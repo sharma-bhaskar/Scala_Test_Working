@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/ScalaTestWorking.iml" filepath="$PROJECT_DIR$/.idea/modules/ScalaTestWorking.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/ScalaTestWorking-build.iml" filepath="$PROJECT_DIR$/.idea/modules/ScalaTestWorking-build.iml" />
+    </modules>
+  </component>
+</project>
